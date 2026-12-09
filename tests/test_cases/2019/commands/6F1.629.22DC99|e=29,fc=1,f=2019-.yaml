@@ -1,11 +1,11 @@
-command_id: 6F1.629.22DC99|e=29,fc=1
+command_id: 6F1.629.22DC99|e=29,fc=1,f=2019-
 test_cases:
 - expected_values:
-    X4_TPMS_BAT_FR: 256
+    X4_TPMS_BAT_FR: 1
     X4_TPMS_POS_FR: 1
     X4_TPMS_RX_FR: 255
-    X4_TP_FR: -24.568
-    X4_TP_SET_FR: -26.616
+    X4_TP_FR: 2.208
+    X4_TP_SET_FR: 2.2
     X4_TT_FR: 69
   response: |-
     629F1101B62DC9951ED
@@ -14,11 +14,11 @@ test_cases:
     629F123340001FF0000
     629F124FF050300FFFF
 - expected_values:
-    X4_TPMS_BAT_FR: 256
+    X4_TPMS_BAT_FR: 1
     X4_TPMS_POS_FR: 1
     X4_TPMS_RX_FR: 255
-    X4_TP_FR: -16.12
-    X4_TP_SET_FR: -26.616
+    X4_TP_FR: 2.241
+    X4_TP_SET_FR: 2.2
     X4_TT_FR: 71
   response: |-
     629F1101B62DC9951ED
@@ -27,11 +27,11 @@ test_cases:
     629F123370001FF0000
     629F124FF050300FFFF
 - expected_values:
-    X4_TPMS_BAT_FR: 256
+    X4_TPMS_BAT_FR: 1
     X4_TPMS_POS_FR: 1
     X4_TPMS_RX_FR: 255
-    X4_TP_FR: -11.256
-    X4_TP_SET_FR: -26.616
+    X4_TP_FR: 2.26
+    X4_TP_SET_FR: 2.2
     X4_TT_FR: 75
   response: |-
     629F1101B62DC9951ED
@@ -40,11 +40,11 @@ test_cases:
     629F123210001FF0000
     629F124FF050500FFFF
 - expected_values:
-    X4_TPMS_BAT_FR: 256
+    X4_TPMS_BAT_FR: 1
     X4_TPMS_POS_FR: 1
     X4_TPMS_RX_FR: 255
-    X4_TP_FR: -10.744
-    X4_TP_SET_FR: -26.616
+    X4_TP_FR: 2.262
+    X4_TP_SET_FR: 2.2
     X4_TT_FR: 77
   response: |-
     629F1101B62DC9951ED
@@ -53,11 +53,11 @@ test_cases:
     629F123310001FF0000
     629F124FF050300FFFF
 - expected_values:
-    X4_TPMS_BAT_FR: 256
+    X4_TPMS_BAT_FR: 1
     X4_TPMS_POS_FR: 1
     X4_TPMS_RX_FR: 255
-    X4_TP_FR: -9.72
-    X4_TP_SET_FR: -26.616
+    X4_TP_FR: 2.266
+    X4_TP_SET_FR: 2.2
     X4_TT_FR: 72
   response: |-
     629F1101B62DC9951ED
@@ -66,11 +66,11 @@ test_cases:
     629F123210001FF0000
     629F124FF050300FFFF
 - expected_values:
-    X4_TPMS_BAT_FR: 256
+    X4_TPMS_BAT_FR: 1
     X4_TPMS_POS_FR: 1
     X4_TPMS_RX_FR: 255
-    X4_TP_FR: -9.72
-    X4_TP_SET_FR: -26.616
+    X4_TP_FR: 2.266
+    X4_TP_SET_FR: 2.2
     X4_TT_FR: 72
   response: |-
     629F1101B62DC9951ED
@@ -79,11 +79,11 @@ test_cases:
     629F1232C0001FF0000
     629F124FF050300FFFF
 - expected_values:
-    X4_TPMS_BAT_FR: 256
+    X4_TPMS_BAT_FR: 1
     X4_TPMS_POS_FR: 1
     X4_TPMS_RX_FR: 255
-    X4_TP_FR: 3.593
-    X4_TP_SET_FR: -26.616
+    X4_TP_FR: 2.318
+    X4_TP_SET_FR: 2.2
     X4_TT_FR: 78
   response: |-
     629F1101B62DC9951ED
@@ -92,10 +92,11 @@ test_cases:
     629F1232D0001FF0000
     629F124FF050500FFFF
 - expected_values:
-    X4_TPMS_BAT_FR: 256
+    X4_TPMS_BAT_FR: 1
     X4_TPMS_POS_FR: 1
     X4_TPMS_RX_FR: 255
-    X4_TP_SET_FR: -26.616
+    X4_TP_FR: 2.341
+    X4_TP_SET_FR: 2.2
     X4_TT_FR: 80
   response: |-
     629F1101B62DC9951ED
